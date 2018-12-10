@@ -4,7 +4,10 @@
 * Apple's UI/UX design [guidelines](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/) include best practices for iOS applications
 
 ## Visual Elements
-* Color Palettes: [Coolors](https://coolors.co/) has amazing preset color palettes and a generator.
-* Gradients: [Colors.io](http://www.gradients.io/) has a select few but [uiGradients](https://uigradients.com/) is the go to.
-* Fonts: Google [fonts](https://fonts.google.com/) is a great resource with free downloadable fonts.
-* Font Pairings: [FontPair](https://fontpair.co/) has common preset font pairings.
+* Inspiration: [Dribble](https://dribbble.com/)
+* UiKits: [Behance](https://www.behance.net/), [Adobe XD Guru](https://www.xdguru.com/)
+* Icons/Logos: [material.io](https://material.io/tools/icons/), [World Vector Logo](https://worldvectorlogo.com/)
+* Color Palettes: [Coolors](https://coolors.co/)
+* Gradients: [Colors.io](http://www.gradients.io/), [uiGradients](https://uigradients.com/)
+* Fonts: [Google fonts](https://fonts.google.com/)
+* Font Pairings: [FontPair](https://fontpair.co/)
